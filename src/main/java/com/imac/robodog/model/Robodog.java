@@ -1,9 +1,9 @@
 package com.imac.robodog.model;
 
 public class Robodog {
- private int age;
- private String name;
- private Breed breed;
+    private int age;
+    private String name;
+    private Breed breed;
 
     public Robodog(int age, String name, Breed breed) {
         this.age = age;
@@ -21,5 +21,13 @@ public class Robodog {
 
     public Breed getBreed() {
         return breed;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public void setBreed(Breed breed) {
+        this.breed = breed;
     }
 }
