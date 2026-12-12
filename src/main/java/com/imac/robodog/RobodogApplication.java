@@ -1,5 +1,6 @@
 package com.imac.robodog;
 
+import com.imac.robodog.controller.DogController;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
@@ -8,7 +9,8 @@ public class RobodogApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(RobodogApplication.class, args);
-        System.out.println("my robo");
+
+
     }
 
 }

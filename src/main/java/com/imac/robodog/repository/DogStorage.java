@@ -3,10 +3,11 @@ package com.imac.robodog.repository;
 import com.imac.robodog.model.Robodog;
 import com.imac.robodog.model.Breed;
 import com.imac.robodog.service.DogCreator;
+import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
 import java.util.List;
-
+@Repository
 public class DogStorage {
 
     private final List<Robodog> roboDogs = new ArrayList<>();
@@ -35,6 +36,12 @@ public class DogStorage {
             }
         }
     }
+
+    public Robodog createRandomDog() {
+        return dogCreator.createRandomDog();
+    }
+
+
 }
 
 
